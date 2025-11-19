@@ -1,0 +1,66 @@
+:root {
+  --bg: #0a0c0f;
+  --rain: #b9c6d6;
+  --warm: #ffcf9f80;
+  --text: #f3f5f7;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: radial-gradient(1200px 800px at 70% 60%, #1a1410 0%, var(--bg) 55%);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.main {
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.canvasWrap {
+  position: relative;
+  width: min(100vw, 1200px);
+  aspect-ratio: 16/9;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px #0009, inset 0 0 120px #0008;
+}
+
+.overlayTitle {
+  position: absolute;
+  bottom: 20px;
+  left: 24px;
+  padding: 10px 14px;
+  background: linear-gradient(180deg, #0000, #0008);
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+}
+
+.title {
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  opacity: 0.85;
+  font-size: 0.95rem;
+}
+
+.footer {
+  padding: 16px 20px 28px;
+  text-align: center;
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
